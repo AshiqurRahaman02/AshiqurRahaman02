@@ -18,7 +18,7 @@ Software Developer at **[Garaaz](https://garaaz.com)**, an auto-parts platform, 
 ## Projects
 
 ### [Apnabook](https://apnabook.in): a second-hand book marketplace
-**1,600+ users · 800+ listings · live on [web](https://apnabook.in) and [Android](https://play.google.com/store/apps/details?id=com.apnabook)**
+**1,800+ users · 800+ listings · live on [web](https://apnabook.in) and [Android](https://play.google.com/store/apps/details?id=com.apnabook)**
 
 I built and launched it end to end: the React Native app, the Next.js web app and the NestJS + MongoDB backend. It has recommendation ranking, end-to-end encrypted chat (RSA + AES), location-aware search and an image-compression pipeline.
 
